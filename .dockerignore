@@ -1,0 +1,15 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyc
+.env
+.env.local
+.idea/
+.vscode/
+*.swp
+*.swo
+.git
+.gitignore
+readme.md
